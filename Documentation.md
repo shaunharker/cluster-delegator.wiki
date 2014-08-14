@@ -61,7 +61,7 @@ Then type
 <h2>(1) target audience </h2>
 
 <p>
-The goal is to make it embarrassingly easy to write software utilizing
+The goal is to make it easier to write software utilizing
 many processes to do embarrassingly parallel computation -- at least in C++.
 </p>
 
